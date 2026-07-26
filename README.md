@@ -47,7 +47,10 @@ calculator/
 - Add scientific calculator functions
 - Add keyboard support for all operations
 - Add calculation history panel
+## 📄 License
 
-## About Visionary Kraft Studio
+This project is open source and available for personal and educational use.
 
-This project is part of the Visionary Kraft Studio JavaScript Collection.
+---
+
+<p align="center">Made with 💜 by VKS (Visionary Kraft Studio) </p>
